@@ -3,7 +3,7 @@
 * this one
 
 ## Prototype (3p)
-* exists [here](https://github.com/KingBoomie/lapsepolvemaagia/tree/master/prototype)
+* exists [here](https://github.com/KingBoomie/lapsepolvemaagia/tree/master/docs)
 
 ### There are a few different views
 * [__Main page__](https://kingboomie.github.io/lapsepolvemaagia/avaleht.html) - Notable general features that can be found on each page: a large top banner, menu, footer with contact information and links to members area. Features that re special to the main page: nice grid layout, google maps integration, time to start/next event, festival description. 
