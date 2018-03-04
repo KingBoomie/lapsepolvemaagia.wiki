@@ -1,8 +1,8 @@
 # Stage one tasks
-## Code repo
+## Code repo (1p)
 * this one
 
-## Prototype
+## Prototype (3p)
 * exists [here](https://github.com/KingBoomie/lapsepolvemaagia/tree/master/prototype)
 
 ### There are a few different views
@@ -13,10 +13,11 @@
 * [__Questionnaire__](https://kingboomie.github.io/lapsepolvemaagia/osale_k_sitluses_.html) - Notable features: a fillable form and a current summary of answers. 
 * [__Supporters__](https://kingboomie.github.io/lapsepolvemaagia/toetajad.html) - supporters page
 
-## Project plan
+## Project plan (5p)
 ### Roles
 * Everyone will work on the frontend, since most of the difficulty lies there. 
 * Kristjan will also work on the backend.
 
 ### Stack overview
-* Frontend will be built on top of gatsby-js, heavily utilizing css-grid, react, 
+* Frontend will be built on top of gatsby-js, heavily utilizing css-grid, react components. 
+* Backend will be build on top of postgre-sql, django, 
